@@ -1,0 +1,204 @@
+
+.wrapper {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1c1c1e, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding:  6pc;
+  font-family: -apple-system, BlinkMacSystemFont,
+    "San Francisco", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  gap: 50px;
+}
+
+/* IMAGE BOX */
+.imageBox {
+  width: 380px;
+  padding: 42px 30px;
+  border-radius: 28px;
+  text-align: center;
+  scale: 0.9;
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.08),
+    rgba(255,255,255,0.02)
+  );
+  backdrop-filter: blur(20px);
+  box-shadow:
+    0 50px 120px rgba(0,0,0,0.9),
+    inset 0 0 0 1px rgba(255,255,255,0.08);
+    text-align: center;
+}
+
+.imageBox img {
+  width: 580px;
+  height: 400px;
+  margin-left: -8pc;
+  margin-bottom: 28px;
+  filter: drop-shadow(0 30px 70px rgba(0,0,0,0.85));
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
+.imageBox h2 {
+  color: #f5f5f7;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.imageBox p {
+  color: #a1a1a6;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+/* FORM BOX */
+.formBox {
+    scale: 0.9;
+  width: 420px;
+  padding: 46px 42px;
+  border-radius: 28px;
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.07),
+    rgba(255,255,255,0.02)
+  );
+  backdrop-filter: blur(22px);
+  box-shadow:
+    0 50px 120px rgba(0,0,0,0.95),
+    inset 0 0 0 1px rgba(255,255,255,0.08);
+  text-align: center;
+}
+
+/* Logo */
+.logo img {
+    height: 80px;
+    width: 120px;
+  margin-bottom: 18px;
+  color: #fff;
+}
+
+/* Title */
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #f5f5f7;
+  margin-bottom: 30px;
+}
+
+.title span {
+  background: linear-gradient(90deg, #fff, #a1a1a6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Row */
+.row {
+  display: flex;
+  gap: 14px;
+}
+
+/* Fields */
+.field {
+  position: relative;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.field input {
+  width: 100%;
+  padding: 15px 16px;
+  border-radius: 14px;
+  border: none;
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  outline: none;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08);
+}
+
+.field input:focus {
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,0.3),
+    0 0 0 4px rgba(255,255,255,0.06);
+}
+
+.field label {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.8rem;
+  color: #9a9a9e;
+  pointer-events: none;
+  transition: 0.25s ease;
+  background: #000;
+  padding: 0 8px;
+}
+
+.field input:focus + label,
+.field input:valid + label {
+  top: -8px;
+  font-size: 0.65rem;
+  color: #fff;
+}
+
+/* Button */
+.button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border-radius: 18px;
+  border: none;
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.35s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 40px rgba(255,255,255,0.6);
+}
+
+/* Links */
+.links {
+  margin-top: 28px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #0a84ff;
+}
+
+.links span {
+  cursor: pointer;
+}
+
+.links span:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .imageBox,
+  .formBox {
+    width: 90%;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+}
